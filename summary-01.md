@@ -11,9 +11,10 @@ _list와 tuple 차이점: 값을 변경할 수 있냐/없냐(tuple은 read only)
 **set**
 - 중복X
 - random
+- key만 저장
 
 **dictionary**
 - key + value
 - key중복X (key중복 시키려면 각각의 객체로 따로 만들어야 함)
 
-_set과 dict 차이점: 중복X_
+_set과 dict 차이점: 구성요소(key랑 value)_
